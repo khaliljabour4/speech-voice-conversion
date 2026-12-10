@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchaudio
+librosa
+soundfile
+scipy
+numpy
+matplotlib
+scikit-learn
+tqdm
+ipykernel
