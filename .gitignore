@@ -9,7 +9,7 @@ data/processed/*
 models/*
 !models/.gitkeep
 *.wav
-*.mp3
+# *.mp3 this is just for testing phase , we will remov it later 
 *.pt
 *.pth
 *.onnx
